@@ -125,9 +125,9 @@ const ContactSection = () => {
                     United Kingdom
                   </h3>
                   <div className="text-gray-600 text-sm leading-relaxed">
-                    <p>Office 4157, 58 Peregrine Road</p>
-                    <p>Hainault, Ilford, Essex</p>
-                    <p>IG6 3SZ</p>
+                    <p>61 Bridge Street</p>
+                    <p>Kington, England</p>
+                    <p>HR5 3DJ</p>
                   </div>
                 </div>
 

@@ -216,9 +216,9 @@ const Footer = () => {
                   <span className="font-semibold text-gray-900 block mb-0.5">
                     United Kingdom
                   </span>
-                  <p>Office 4157, 58 Peregrine Road</p>
-                  <p>Hainault, Ilford, Essex</p>
-                  <p>IG6 3SZ</p>
+                  <p>61 Bridge Street</p>
+                  <p>Kington, England</p>
+                  <p>HR5 3DJ</p>
                 </div>
               </li>
 

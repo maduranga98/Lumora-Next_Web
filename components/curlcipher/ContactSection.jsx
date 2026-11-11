@@ -116,13 +116,13 @@ const ContactSection = () => {
       title: "Headquarters",
       content: (
         <div className="text-gray-400 text-sm leading-relaxed">
-          Office 4157, 58 Peregrine Road
+          61 Bridge Street
           <br />
-          Hainault, Ilford, Essex
+          Kington, England
           <br />
           United Kingdom
           <br />
-          IG6 3SZ
+          HR5 3DJ
         </div>
       ),
     },

@@ -807,10 +807,10 @@ const PrivacyPolicy = () => {
                     <strong>LUMORA VENTURES PVT LTD</strong>
                   </p>
                   <p className="font-inter text-gray-700 mb-2">
-                    Office 4157, 58 Peregrine Road
+                    61 Bridge Street
                   </p>
                   <p className="font-inter text-gray-700 mb-2">
-                    Hainault, Ilford, Essex IG6 3SZ
+                    Kington, HR5 3DJ
                   </p>
                   <p className="font-inter text-gray-700">England</p>
                 </div>

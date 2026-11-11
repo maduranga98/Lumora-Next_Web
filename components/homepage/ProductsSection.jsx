@@ -133,20 +133,47 @@ const ProductsSection = () => {
       },
     },
     {
-      name: "LumoraOS",
-      shortDesc: "Complete business management suite",
+      name: "PitStopIQ",
+      shortDesc: "Digital vehicle service records with automated SMS reminders",
       fullDesc:
-        'Comprehensive ERP solution tracking every aspect of your business from production to sales. Manage inventory, staff, vehicles, deliveries, and finances with revolutionary "mark sold" feature that eliminates theft and guarantees zero market returns.',
-      image: "/images/products/product-lumoraos.avif",
+        "Replace paper service cards with digital vehicle records. A web-based platform for vehicle service centers that tracks every vehicle's full service history, sends automated SMS reminders based on mileage, and gives owners clear visibility into their business, all from one system.",
+      image: "/images/products/product-pitstopiq.avif",
+      website: "https://pitstopiq.com/",
       features: [
-        "Item tracking from production to point-of-sale",
-        "GPS-enabled staff attendance and field operations",
-        "Sales rep mobile app with offline capability",
-        'Revolutionary "mark sold" anti-theft system',
+        "QR code per vehicle with full digital service history",
+        "Automatic SMS reminders based on mileage and due dates",
+        "PDF invoice generation, shareable via WhatsApp",
+        "Analytics, revenue reports, and multi-branch support",
       ],
-      audience: "Distribution, manufacturing, food & beverage, retail",
+      audience: "Vehicle service centers, garages, and auto workshops",
       status: "ACTIVE",
-      metrics: ["0% Returns", "Zero Theft", "99.5% Inventory Accuracy"],
+      metrics: [
+        "QR-Based Vehicle Tracking",
+        "SMS Automated",
+        "Multi-Branch Ready",
+      ],
+    },
+    {
+      name: "Firmicore",
+      shortDesc: "Mobile-first CMMS for manufacturing and process plants",
+      fullDesc:
+        "Strength at the core of every machine. A mobile-first CMMS that replaces paper logbooks, spreadsheets, and group chats with one connected system, giving every role the same real-time view of maintenance and reducing reactive repairs and missing spare parts.",
+      image: "/images/products/product-firmicore.avif",
+      website: "https://firmicore.com/",
+      features: [
+        "Machine registry with QR codes and automatic health scoring",
+        "Breakdown management with Kanban board and root-cause tracking",
+        "Work orders from draft to closed with checklists and parts requests",
+        "Preventive maintenance scheduling and compliance dashboards",
+      ],
+      audience:
+        "Manufacturing and process plants: food & beverage, pharmaceuticals, packaging, textiles, chemicals",
+      status: "ACTIVE",
+      metrics: [
+        "9 Role-Based Workspaces",
+        "0–100 Health Score",
+        "15+ Report Types",
+      ],
     },
   ];
 

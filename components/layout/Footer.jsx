@@ -201,12 +201,20 @@ const Footer = () => {
               {/* Phone */}
               <li className="flex items-start gap-3">
                 <Phone className="w-4 h-4 text-blue-900 mt-1 shrink-0" />
-                <a
-                  href="tel:+94719998500"
-                  className="text-gray-600 hover:text-blue-900 transition-colors text-sm"
-                >
-                  +94 71 999 8500
-                </a>
+                <div className="flex flex-col">
+                  <a
+                    href="tel:+94766206555"
+                    className="text-gray-600 hover:text-blue-900 transition-colors text-sm"
+                  >
+                    +94 76 620 6555
+                  </a>
+                  <a
+                    href="tel:+94711100800"
+                    className="text-gray-600 hover:text-blue-900 transition-colors text-sm"
+                  >
+                    +94 71 110 0800
+                  </a>
+                </div>
               </li>
 
               {/* UK Address */}

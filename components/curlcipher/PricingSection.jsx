@@ -146,12 +146,6 @@ const PricingSection = () => {
                     </li>
                   ))}
                 </ul>
-
-                <button
-                  className={`w-full py-3 rounded-xl font-semibold transition-colors ${plan.popular ? "bg-blue-900 text-white hover:bg-blue-800 shadow-lg" : "bg-blue-50 text-blue-900 hover:bg-blue-100"}`}
-                >
-                  Choose {plan.name}
-                </button>
               </div>
             </AnimatedSection>
           ))}

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, CheckCircle2, PlayCircle } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -62,10 +62,6 @@ const HeroSection = () => {
                 Get Started Free
                 <ArrowRight className="w-5 h-5" />
               </Link>
-              <button className="inline-flex justify-center items-center gap-2 px-8 py-4 bg-white/10 text-white border border-white/20 rounded-full font-semibold hover:bg-white/20 transition-all backdrop-blur-sm w-full sm:w-auto">
-                <PlayCircle className="w-5 h-5 text-cyan-400" />
-                Watch Demo
-              </button>
             </div>
 
             {/* Trust Indicators */}

@@ -193,7 +193,7 @@ const ProductsSection = () => {
 
           {/* Product Grid */}
           <StaggerContainer
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12"
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
             staggerDelay={0.1}
           >
             {products.map((product) => (
@@ -238,17 +238,6 @@ const ProductsSection = () => {
               </StaggerItem>
             ))}
           </StaggerContainer>
-
-          {/* View All Products CTA */}
-          <AnimatedSection className="text-center" delay={0.3}>
-            <Link
-              href="#products"
-              className="inline-flex items-center gap-2 px-8 py-3 bg-blue-900 text-white font-semibold rounded-full hover:bg-blue-800 transition-all duration-300 shadow-md hover:shadow-lg"
-            >
-              View All Products
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </AnimatedSection>
         </div>
       </section>
 

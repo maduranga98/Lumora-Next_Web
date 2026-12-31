@@ -4,7 +4,8 @@ import WhoWeAreSection from "@/components/homepage/WhoWeAreSection";
 import WhatWeDoSection from "@/components/homepage/WhatWeDoSection";
 import ProductsSection from "@/components/homepage/ProductsSection";
 import IndustriesSection from "@/components/homepage/IndustriesSection";
-import InnovationSection from "@/components/homepage/InnovationSection";
+import ProcessSection from "@/components/homepage/ProcessSection";
+import ClientsSection from "@/components/homepage/ClientsSection";
 import CTASection from "@/components/homepage/CTASection";
 import ContactSection from "@/components/homepage/ContactSection";
 import ScrollManager from "@/components/homepage/ScrollManager";
@@ -25,28 +26,14 @@ export default function Home() {
       {/* Main content - server-rendered for SEO */}
       <Navbar />
 
-      {/* Section 1: Hero */}
       <HeroSection />
-
-      {/* Section 2: Who We Are */}
-      <WhoWeAreSection />
-
-      {/* Section 3: What We Do */}
+      <ClientsSection />
       <WhatWeDoSection />
-
-      {/* Section 4: Our Products */}
       <ProductsSection />
-
-      {/* Section 5: Industries We Serve */}
+      <WhoWeAreSection />
       <IndustriesSection />
-
-      {/* Section 6: Innovation Highlights */}
-      <InnovationSection />
-
-      {/* Section 7: Call to Action */}
+      <ProcessSection />
       <CTASection />
-
-      {/* Section 8: Contact */}
       <div id="contact-wrapper">
         <ContactSection />
       </div>

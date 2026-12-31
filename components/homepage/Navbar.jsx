@@ -43,7 +43,7 @@ const Navbar = () => {
 
   useEffect(() => {
     const handleResize = () => {
-      if (window.innerWidth >= 768) {
+      if (window.innerWidth >= 1024) {
         setIsOpen(false);
       }
     };
@@ -105,6 +105,7 @@ const Navbar = () => {
     { href: "#services", label: "Services", isScroll: true },
     { href: "#products", label: "Products", isScroll: true, hasDropdown: true },
     { href: "#industries", label: "Industries", isScroll: true },
+    { href: "#customers", label: "Customers", isScroll: true },
     { href: "#about", label: "About", isScroll: true },
     { href: "/blog", label: "Blog", isScroll: false },
     { href: "#contact", label: "Contact", isScroll: true },
@@ -201,7 +202,7 @@ const Navbar = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-1 lg:space-x-2">
+          <div className="hidden lg:flex items-center space-x-1 lg:space-x-2">
             {navLinks.map((link, index) => (
               <div key={index} className="relative" ref={link.hasDropdown ? productsRef : null}>
                 {link.hasDropdown ? (
@@ -303,7 +304,7 @@ const Navbar = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className={`md:hidden p-2 rounded-lg transition-colors ${
+            className={`lg:hidden p-2 rounded-lg transition-colors ${
               scrolled ? "text-gray-700" : "text-white"
             }`}
             aria-label="Toggle navigation"
@@ -325,7 +326,7 @@ const Navbar = () => {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.2 }}
-            className="md:hidden overflow-hidden"
+            className="lg:hidden overflow-hidden max-h-[calc(100svh-5rem)] overflow-y-auto"
           >
             <div className="bg-white shadow-lg px-4 py-4 space-y-1">
               {navLinks.map((link, index) =>

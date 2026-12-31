@@ -14,6 +14,7 @@ import {
   ExternalLink,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import SectionHeader from "./SectionHeader";
 import AnimatedSection, {
   StaggerContainer,
   StaggerItem,
@@ -182,14 +183,13 @@ const ProductsSection = () => {
       <section id="products" className="py-20 md:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           {/* Section Header */}
-          <AnimatedSection className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-blue-900 mb-4">
-              Our Products
-            </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Proven solutions serving businesses across Sri Lanka and beyond.
-            </p>
-          </AnimatedSection>
+          <AnimatedSection>
+          <SectionHeader
+            eyebrow="Products"
+            title="Our products"
+            description="10+ products built for businesses in Sri Lanka and beyond. Here are some of them."
+          />
+        </AnimatedSection>
 
           {/* Product Grid */}
           <StaggerContainer

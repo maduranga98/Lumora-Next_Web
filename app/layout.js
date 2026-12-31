@@ -13,7 +13,7 @@ export const metadata = {
     template: "%s | Lumora Ventures",
   },
   description:
-    "Full-spectrum technology company delivering web apps, mobile applications, AI/ML solutions, and industrial automation. From concept to deployment - 250+ projects delivered.",
+    "Full-spectrum technology company delivering web apps, mobile applications, AI/ML solutions, and industrial automation. 3+ years of excellence and 10+ products.",
   keywords: [
     "software development",
     "mobile apps",

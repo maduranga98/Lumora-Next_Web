@@ -83,7 +83,7 @@ export default function JsonLdSchema() {
               isPartOf: { "@id": "https://www.lumoraventures.com/#website" },
               about: { "@id": "https://www.lumoraventures.com/#organization" },
               description:
-                "We build everything your business needs: elegant web and mobile applications, intelligent automation systems, and advanced AI solutions that drive real results. 250+ projects delivered.",
+                "We build everything your business needs: elegant web and mobile applications, intelligent automation systems, and advanced AI solutions that drive real results. 3+ years of excellence and 10+ products.",
               breadcrumb: { "@id": "https://www.lumoraventures.com/#breadcrumb" },
               inLanguage: "en-US",
               potentialAction: [

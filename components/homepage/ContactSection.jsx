@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Mail, Phone, MapPin, Send } from "lucide-react";
+import SectionHeader from "./SectionHeader";
 import AnimatedSection from "@/components/animation/AnimatedSection";
 import { getFirestore, collection, addDoc, serverTimestamp } from "firebase/firestore";
 import { getFunctions, httpsCallable } from "firebase/functions";
@@ -67,13 +68,11 @@ const ContactSection = () => {
     <section id="contact" className="py-20 md:py-24 bg-gray-50 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <AnimatedSection className="text-center mb-12">
-          <p className="text-sm font-semibold text-cyan-500 uppercase tracking-wider mb-3">
-            Get In Touch
-          </p>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-blue-900 mb-4">
-            Let&apos;s Build Something Great Together
-          </h2>
+        <AnimatedSection>
+          <SectionHeader
+            eyebrow="Get In Touch"
+            title="Let's build something great together"
+          />
         </AnimatedSection>
 
         <div className="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">

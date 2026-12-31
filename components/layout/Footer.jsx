@@ -92,7 +92,7 @@ const Footer = () => {
 
   return (
     <footer
-      className="bg-gray-100 text-gray-700"
+      className="bg-slate-950 text-slate-300"
       role="contentinfo"
       itemScope
       itemType="https://schema.org/WPFooter"
@@ -114,7 +114,7 @@ const Footer = () => {
               itemProp="logo"
             />
             <span
-              className="font-bold text-lg text-blue-900 group-hover:text-blue-700 transition-colors"
+              className="font-bold text-lg text-white group-hover:text-blue-300 transition-colors"
               itemProp="name"
             >
               LUMORA VENTURES
@@ -126,7 +126,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
           {/* About Us */}
           <div>
-            <h3 className="text-sm font-semibold text-blue-900 uppercase tracking-wider mb-5">
+            <h3 className="text-sm font-semibold text-white uppercase tracking-wider mb-5">
               About Us
             </h3>
             <nav aria-label="Footer about links">
@@ -139,14 +139,14 @@ const Footer = () => {
                         onClick={(e) =>
                           scrollToSection(e, link.href.replace("#", ""))
                         }
-                        className="text-gray-600 hover:text-blue-900 transition-colors text-sm"
+                        className="text-slate-400 hover:text-white transition-colors text-sm"
                       >
                         {link.name}
                       </a>
                     ) : (
                       <Link
                         href={link.href}
-                        className="text-gray-600 hover:text-blue-900 transition-colors text-sm"
+                        className="text-slate-400 hover:text-white transition-colors text-sm"
                       >
                         {link.name}
                       </Link>
@@ -159,7 +159,7 @@ const Footer = () => {
 
           {/* Services */}
           <div>
-            <h3 className="text-sm font-semibold text-blue-900 uppercase tracking-wider mb-5">
+            <h3 className="text-sm font-semibold text-white uppercase tracking-wider mb-5">
               Services
             </h3>
             <nav aria-label="Footer services links">
@@ -171,7 +171,7 @@ const Footer = () => {
                       onClick={(e) =>
                         scrollToSection(e, service.href.replace("#", ""))
                       }
-                      className="text-gray-600 hover:text-blue-900 transition-colors text-sm"
+                      className="text-slate-400 hover:text-white transition-colors text-sm"
                     >
                       {service.name}
                     </a>
@@ -183,16 +183,16 @@ const Footer = () => {
 
           {/* Contact */}
           <div>
-            <h3 className="text-sm font-semibold text-blue-900 uppercase tracking-wider mb-5">
+            <h3 className="text-sm font-semibold text-white uppercase tracking-wider mb-5">
               Contact
             </h3>
             <ul className="space-y-4">
               {/* Email */}
               <li className="flex items-start gap-3">
-                <Mail className="w-4 h-4 text-blue-900 mt-1 shrink-0" />
+                <Mail className="w-4 h-4 text-cyan-400 mt-1 shrink-0" />
                 <a
                   href="mailto:info@lumoraventures.com"
-                  className="text-gray-600 hover:text-blue-900 transition-colors text-sm"
+                  className="text-slate-400 hover:text-white transition-colors text-sm"
                 >
                   info@lumoraventures.com
                 </a>
@@ -200,17 +200,17 @@ const Footer = () => {
 
               {/* Phone */}
               <li className="flex items-start gap-3">
-                <Phone className="w-4 h-4 text-blue-900 mt-1 shrink-0" />
+                <Phone className="w-4 h-4 text-cyan-400 mt-1 shrink-0" />
                 <div className="flex flex-col">
                   <a
                     href="tel:+94766206555"
-                    className="text-gray-600 hover:text-blue-900 transition-colors text-sm"
+                    className="text-slate-400 hover:text-white transition-colors text-sm"
                   >
                     +94 76 620 6555
                   </a>
                   <a
                     href="tel:+94711100800"
-                    className="text-gray-600 hover:text-blue-900 transition-colors text-sm"
+                    className="text-slate-400 hover:text-white transition-colors text-sm"
                   >
                     +94 71 110 0800
                   </a>
@@ -219,9 +219,9 @@ const Footer = () => {
 
               {/* UK Address */}
               <li className="flex items-start gap-3">
-                <MapPin className="w-4 h-4 text-blue-900 mt-1 shrink-0" />
-                <div className="text-sm text-gray-600">
-                  <span className="font-semibold text-gray-900 block mb-0.5">
+                <MapPin className="w-4 h-4 text-cyan-400 mt-1 shrink-0" />
+                <div className="text-sm text-slate-400">
+                  <span className="font-semibold text-slate-200 block mb-0.5">
                     United Kingdom
                   </span>
                   <p>61 Bridge Street</p>
@@ -232,9 +232,9 @@ const Footer = () => {
 
               {/* Sri Lanka Address */}
               <li className="flex items-start gap-3">
-                <MapPin className="w-4 h-4 text-blue-900 mt-1 shrink-0" />
-                <div className="text-sm text-gray-600">
-                  <span className="font-semibold text-gray-900 block mb-0.5">
+                <MapPin className="w-4 h-4 text-cyan-400 mt-1 shrink-0" />
+                <div className="text-sm text-slate-400">
+                  <span className="font-semibold text-slate-200 block mb-0.5">
                     Sri Lanka
                   </span>
                   <p>Kurunegala Road</p>
@@ -246,9 +246,9 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-gray-200 pt-8">
+        <div className="border-t border-white/10 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-sm text-gray-500">
+            <p className="text-sm text-slate-400">
               &copy; {currentYear} Lumora Ventures. All rights reserved.
             </p>
 
@@ -260,7 +260,7 @@ const Footer = () => {
                   <a
                     key={social.name}
                     href={social.url}
-                    className="text-gray-400 hover:text-blue-900 transition-colors"
+                    className="text-slate-400 hover:text-white transition-colors"
                     aria-label={`Follow us on ${social.name}`}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -276,7 +276,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/privacy-policy"
-                    className="text-sm text-gray-500 hover:text-blue-900 transition-colors"
+                    className="text-sm text-slate-400 hover:text-white transition-colors"
                   >
                     Privacy Policy
                   </Link>
@@ -284,7 +284,7 @@ const Footer = () => {
                 <li>
                   <Link
                     href="/terms-of-service"
-                    className="text-sm text-gray-500 hover:text-blue-900 transition-colors"
+                    className="text-sm text-slate-400 hover:text-white transition-colors"
                   >
                     Terms of Service
                   </Link>

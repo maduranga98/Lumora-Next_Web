@@ -2,7 +2,7 @@
 export const metadata = {
   title: "Lumora Ventures | Complete Technology Solutions: From Apps to AI",
   description:
-    "Leading Sri Lankan technology company delivering web apps, mobile applications, AI/ML solutions, and industrial automation. Transform your business with cutting-edge software solutions - 250+ projects delivered.",
+    "Leading Sri Lankan technology company delivering web apps, mobile applications, AI/ML solutions, and industrial automation. Transform your business with cutting-edge software solutions - 3+ years of excellence and 10+ products.",
   keywords: [
     "software development Sri Lanka",
     "mobile app development",
@@ -44,7 +44,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Lumora Ventures | Complete Technology Solutions",
     description:
-      "Software, Mobile, AI & Automation solutions that drive real results. 250+ projects delivered.",
+      "Software, Mobile, AI & Automation solutions that drive real results. 3+ years of excellence and 10+ products.",
     images: ["/twitter-image.jpg"],
     creator: "@lumoraventures",
   },

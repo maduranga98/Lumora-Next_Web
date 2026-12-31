@@ -1,80 +1,66 @@
-"use client";
-
-import { useState, useEffect } from "react";
-import { ArrowRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
-import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
+import { stats } from "@/app/data/company";
 
-const HeroSection = () => {
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
+export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative flex items-center overflow-hidden pt-20"
-      style={{ minHeight: "100vh" }}
+      className="relative flex min-h-svh flex-col overflow-hidden bg-slate-950 pt-20"
     >
-      {/* Full-width hero background image */}
       <Image
         src="/images/hero-tech-team.avif"
-        alt="Professional tech team working at Lumora Ventures"
+        alt=""
         fill
         priority
-        className="object-cover"
         sizes="100vw"
+        className="object-cover opacity-30"
       />
+      <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/85 to-blue-950/40" />
 
-      {/* Subtle dark overlay for depth */}
-      <div className="absolute inset-0 bg-black/20 z-[1]" />
-
-      {/* Content container */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-6 lg:px-8">
-        {/* Text overlay box */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={mounted ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.7, delay: 0.2 }}
-          className="bg-white/95 backdrop-blur-sm rounded-2xl p-8 sm:p-10 md:p-12 max-w-xl shadow-elevated"
-        >
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-blue-900 leading-tight mb-4">
-            LUMORA VENTURES
+      <div className="relative mx-auto flex w-full max-w-7xl flex-1 items-center px-6 py-16 lg:px-8">
+        <div className="max-w-3xl animate-fade-in-up">
+          <p className="mb-6 inline-block rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-sm font-medium text-cyan-300">
+            3+ Years of Excellence
+          </p>
+          <h1 className="text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
+            Software and automation that moves your business{" "}
+            <span className="text-cyan-400">forward</span>
           </h1>
-
-          <p className="text-lg md:text-xl text-gray-700 leading-relaxed mb-3">
-            Building tomorrow&apos;s technology solutions today.
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-300">
+            Lumora Ventures builds web and mobile applications, AI solutions and
+            industrial automation for customers in Sri Lanka and overseas.
           </p>
+          <div className="mt-10 flex flex-col gap-4 sm:flex-row">
+            <a
+              href="#contact"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-blue-600 px-7 py-3.5 font-semibold text-white transition-colors hover:bg-blue-500"
+            >
+              Start a Project
+              <ArrowRight className="h-5 w-5" />
+            </a>
+            <a
+              href="#products"
+              className="inline-flex items-center justify-center rounded-full border border-white/25 px-7 py-3.5 font-semibold text-white transition-colors hover:bg-white/10"
+            >
+              Explore Our Products
+            </a>
+          </div>
+        </div>
+      </div>
 
-          <p className="text-base text-gray-600 leading-relaxed mb-8">
-            From AI-powered automation to complete business management systems,
-            we create software that solves real problems.
-          </p>
-
-          {/* <Link
-            href="#about"
-            onClick={(e) => {
-              e.preventDefault();
-              const el = document.getElementById("about");
-              if (el) {
-                const navbarHeight = window.innerWidth >= 1280 ? 80 : 64;
-                const offset = el.getBoundingClientRect().top + window.pageYOffset - navbarHeight - 20;
-                window.scrollTo({ top: offset, behavior: "smooth" });
-                window.history.pushState(null, "", "#about");
-              }
-            }}
-            className="group inline-flex items-center gap-2 text-blue-600 font-semibold text-lg hover:text-blue-800 transition-colors"
-          >
-            Read More
-            <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-          </Link> */}
-        </motion.div>
+      <div className="relative border-t border-white/10 bg-white/5 backdrop-blur-sm">
+        <dl className="mx-auto grid max-w-7xl grid-cols-2 gap-y-8 px-6 py-8 lg:grid-cols-4 lg:px-8">
+          {stats.map(({ value, label }) => (
+            <div key={label} className="flex flex-col-reverse justify-end px-2 text-center">
+              <dt className="mt-1 text-sm text-slate-400">{label}</dt>
+              <dd className="text-2xl font-bold text-white md:text-3xl">
+                {value}
+              </dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </section>
   );
-};
-
-export default HeroSection;
+}

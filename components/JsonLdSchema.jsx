@@ -23,13 +23,14 @@ export default function JsonLdSchema() {
                 caption: "Lumora Ventures",
               },
               image: { "@id": "https://www.lumoraventures.com/#logo" },
-              description: "Leading Sri Lankan technology company delivering software development, mobile applications, AI/ML solutions, and industrial automation. Transform your business with cutting-edge technology solutions.",
+              description: "Technology company delivering software development, mobile applications, AI/ML solutions, and industrial automation. Transform your business with cutting-edge technology solutions.",
               foundingDate: "2020",
               address: {
                 "@type": "PostalAddress",
-                addressLocality: "Kandy",
-                addressRegion: "Central Province",
-                addressCountry: "LK",
+                streetAddress: "61 Bridge Street",
+                addressLocality: "Kington",
+                postalCode: "HR5 3DJ",
+                addressCountry: "GB",
               },
               contactPoint: [
                 {

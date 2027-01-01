@@ -1,37 +1,26 @@
 import Image from "next/image";
 import { customers } from "@/app/data/company";
-import SectionHeader from "./SectionHeader";
 
-function LogoCard({ name, logo, dark }) {
+function Logo({ name, logo, dark }) {
   return (
-    <div className="flex h-full w-44 flex-col rounded-2xl border border-slate-200 bg-white p-4 sm:w-52">
-      <div
-        className={`relative h-24 overflow-hidden rounded-lg ${dark ? "bg-black" : "bg-white"}`}
-      >
-        <Image
-          src={logo}
-          alt={`${name} logo`}
-          fill
-          sizes="200px"
-          className="object-contain p-2"
-        />
-      </div>
-      <p className="mt-3 text-center text-sm font-medium leading-snug text-slate-700">
-        {name}
-      </p>
+    <div
+      title={name}
+      className={`relative h-16 w-32 overflow-hidden rounded-lg opacity-70 grayscale transition duration-300 hover:opacity-100 hover:grayscale-0 ${
+        dark ? "bg-black" : "bg-white"
+      }`}
+    >
+      <Image src={logo} alt={`${name} logo`} fill sizes="128px" className="object-contain p-1" />
     </div>
   );
 }
 
 export default function ClientsSection() {
   return (
-    <section id="customers" className="scroll-mt-20 bg-slate-50 py-20 md:py-24">
+    <section id="customers" className="scroll-mt-20 border-b border-slate-100 bg-white py-10">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <SectionHeader
-          eyebrow="Our Customers"
-          title="Trusted by growing businesses"
-          description="We are proud to work with local and international customers."
-        />
+        <h2 className="mb-6 text-center text-sm font-medium text-slate-500">
+          Trusted by growing businesses
+        </h2>
         {/* The second copy makes the loop seamless and is hidden from screen readers. */}
         <div className="marquee overflow-hidden">
           <div className="marquee-track flex w-max">
@@ -43,7 +32,7 @@ export default function ClientsSection() {
               >
                 {customers.map((customer) => (
                   <li key={customer.name}>
-                    <LogoCard {...customer} />
+                    <Logo {...customer} />
                   </li>
                 ))}
               </ul>

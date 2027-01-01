@@ -187,7 +187,7 @@ const ProductsSection = () => {
           <SectionHeader
             eyebrow="Products"
             title="Our products"
-            description="10+ products built for businesses in Sri Lanka and beyond. Here are some of them."
+            description="10+ products built. Here are some of them."
           />
         </AnimatedSection>
 

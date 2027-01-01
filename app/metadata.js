@@ -2,9 +2,9 @@
 export const metadata = {
   title: "Lumora Ventures | Complete Technology Solutions: From Apps to AI",
   description:
-    "Leading Sri Lankan technology company delivering web apps, mobile applications, AI/ML solutions, and industrial automation. Transform your business with cutting-edge software solutions - 3+ years of excellence and 10+ products.",
+    "Technology company delivering web apps, mobile applications, AI/ML solutions, and industrial automation. Transform your business with cutting-edge software solutions - 3+ years of excellence and 10+ products.",
   keywords: [
-    "software development Sri Lanka",
+    "software development",
     "mobile app development",
     "AI solutions",
     "machine learning",
@@ -20,8 +20,6 @@ export const metadata = {
     "computer vision",
     "business automation",
     "Lumora Ventures",
-    "Sri Lanka tech company",
-    "Kandy software company",
   ],
   openGraph: {
     title: "Lumora Ventures | Complete Technology Solutions: From Apps to AI",

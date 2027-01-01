@@ -6,7 +6,6 @@ import ProductsSection from "@/components/homepage/ProductsSection";
 import IndustriesSection from "@/components/homepage/IndustriesSection";
 import ProcessSection from "@/components/homepage/ProcessSection";
 import ClientsSection from "@/components/homepage/ClientsSection";
-import CTASection from "@/components/homepage/CTASection";
 import ContactSection from "@/components/homepage/ContactSection";
 import ScrollManager from "@/components/homepage/ScrollManager";
 import PageViewTracker from "@/components/homepage/PageViewTracker";
@@ -30,10 +29,9 @@ export default function Home() {
       <ClientsSection />
       <WhatWeDoSection />
       <ProductsSection />
-      <WhoWeAreSection />
-      <IndustriesSection />
       <ProcessSection />
-      <CTASection />
+      <IndustriesSection />
+      <WhoWeAreSection />
       <div id="contact-wrapper">
         <ContactSection />
       </div>

@@ -31,7 +31,6 @@ export const metadata = {
     "custom software",
     "SaaS development",
     "enterprise solutions",
-    "Sri Lanka",
     "Lumora Ventures",
   ],
   authors: [{ name: "Lumora Ventures Team" }],
@@ -129,9 +128,10 @@ const organizationSchema = {
   foundingDate: "2020",
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Kandy",
-    addressRegion: "Central Province",
-    addressCountry: "LK",
+    streetAddress: "61 Bridge Street",
+    addressLocality: "Kington",
+    postalCode: "HR5 3DJ",
+    addressCountry: "GB",
   },
   contactPoint: [
     {

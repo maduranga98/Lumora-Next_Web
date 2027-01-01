@@ -1,11 +1,4 @@
-// Single source of truth for the company facts shown on the homepage.
-
-export const stats = [
-  { value: "3+", label: "Years of Excellence" },
-  { value: "10+", label: "Products Built" },
-  { value: "Local & Global", label: "Customers Served" },
-  { value: "2", label: "Offices: Sri Lanka & UK" },
-];
+// Customer logos shown on the homepage.
 
 const logo = (file) => `/customers/web/${file}.webp`;
 

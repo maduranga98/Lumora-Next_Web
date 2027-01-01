@@ -105,7 +105,6 @@ const Navbar = () => {
     { href: "#services", label: "Services", isScroll: true },
     { href: "#products", label: "Products", isScroll: true, hasDropdown: true },
     { href: "#industries", label: "Industries", isScroll: true },
-    { href: "#customers", label: "Customers", isScroll: true },
     { href: "#about", label: "About", isScroll: true },
     { href: "/blog", label: "Blog", isScroll: false },
     { href: "#contact", label: "Contact", isScroll: true },
